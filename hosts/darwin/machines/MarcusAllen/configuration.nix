@@ -13,10 +13,11 @@
     enable = true;
     customSettings = {
       allowed-users = ["*"];
+      trusted-users = ["root" "@admin"];
       max-jobs = "auto";
       cores = 0;
       auto-optimise-store = false;
-      extra-substituters = [
+      extra-trusted-substituters = [
         "https://nix-community.cachix.org"
       ];
       extra-trusted-public-keys = [
