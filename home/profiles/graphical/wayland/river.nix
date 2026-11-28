@@ -31,7 +31,13 @@
   swayidle = "${pkgs.swayidle}/bin/swayidle";
   waylockWrapper =
     pkgs.writeShellScriptBin "waylock"
-    "${pkgs.waylock}/bin/waylock -init-color 0x${c.bg-bright} -input-color 0x${c.dark-pink} -fail-color 0x${c.dark-red} $@";
+    ''
+      exec ${pkgs.waylock}/bin/waylock \
+        -init-color 0x${c.bg-bright} \
+        -input-color 0x${c.dark-pink} \
+        -fail-color 0x${c.dark-red} \
+        "$@"
+    '';
   waylockCommand = "${waylockWrapper}/bin/waylock";
   wobSocket = "$XDG_RUNTIME_DIR/wob.sock";
 
@@ -236,11 +242,11 @@ in {
     Service = {
       ExecStart = ''
         ${swayidle} \
-          -w timeout 900 ${waylockCommand} \
-          before-sleep ${waylockCommand} \
+          -w timeout 900 "${waylockCommand} -fork-on-lock" \
+          before-sleep "${waylockCommand} -fork-on-lock" \
           timeout 915 "${brightnessctl} -s; ${brightnessctl} set 0" \
           resume "${brightnessctl} -r" \
-          lock ${waylockCommand}
+          lock "${waylockCommand} -fork-on-lock"
       '';
       Restart = "on-failure";
       RestartSec = 1;
