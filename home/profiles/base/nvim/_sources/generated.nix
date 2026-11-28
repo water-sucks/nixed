@@ -124,16 +124,16 @@
   };
   plugin-flutter-tools-nvim = {
     pname = "plugin-flutter-tools-nvim";
-    version = "7034ae42d5c67708db076d20937c269c6c6e8937";
+    version = "0ff50ae646599788c71779ffa47ce46350a35724";
     src = fetchFromGitHub {
       owner = "akinsho";
       repo = "flutter-tools.nvim";
-      rev = "7034ae42d5c67708db076d20937c269c6c6e8937";
+      rev = "0ff50ae646599788c71779ffa47ce46350a35724";
       fetchSubmodules = false;
-      sha256 = "sha256-uXibetGM+6zVoLNde1EiPqPD6W8kM8Q98lkUE8qMoZs=";
+      sha256 = "sha256-a0xGbZvDSznRPuBVzO22GQpqv3kIBonbBwklO3MaeE0=";
     };
     pretty-name = "flutter-tools.nvim";
-    date = "2026-10-30";
+    date = "2026-11-22";
   };
   plugin-friendly-snippets = {
     pname = "plugin-friendly-snippets";
@@ -150,16 +150,16 @@
   };
   plugin-gitsigns-nvim = {
     pname = "plugin-gitsigns-nvim";
-    version = "dc7698f932792a764d3db95fedee26c38e728355";
+    version = "166c03131e6a3528f692dd89f37668d991f17baa";
     src = fetchFromGitHub {
       owner = "lewis6991";
       repo = "gitsigns.nvim";
-      rev = "dc7698f932792a764d3db95fedee26c38e728355";
+      rev = "166c03131e6a3528f692dd89f37668d991f17baa";
       fetchSubmodules = false;
-      sha256 = "sha256-xalBWhbRY6ovnKjoXnQXx5xTyQ3Wug9/kg1exRkDqzA=";
+      sha256 = "sha256-tdGW+llx0ZpYWgf0wJANdT3qKeiCMWO03+REny67dKM=";
     };
     pretty-name = "gitsigns.nvim";
-    date = "2026-11-13";
+    date = "2026-11-25";
   };
   plugin-guess-indent-nvim = {
     pname = "plugin-guess-indent-nvim";
@@ -176,16 +176,16 @@
   };
   plugin-indent-blankline-nvim = {
     pname = "plugin-indent-blankline-nvim";
-    version = "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d";
+    version = "fbc6d88222b5f75613cb95a22e89aa2f4e318a81";
     src = fetchFromGitHub {
       owner = "lukas-reineke";
       repo = "indent-blankline.nvim";
-      rev = "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d";
+      rev = "fbc6d88222b5f75613cb95a22e89aa2f4e318a81";
       fetchSubmodules = false;
-      sha256 = "sha256-vVzaXiVgpn/CbgFSXOPHwaTdnKxW9fbI2Sse+BiJczw=";
+      sha256 = "sha256-w5uOIzYA13Qb5WvfyKVYWOl8WKxY08wyIc+r37U3/cM=";
     };
     pretty-name = "indent-blankline.nvim";
-    date = "2026-09-04";
+    date = "2026-11-25";
   };
   plugin-lazy-nvim = {
     pname = "plugin-lazy-nvim";
@@ -215,18 +215,18 @@
   };
   plugin-leap-nvim = {
     pname = "plugin-leap-nvim";
-    version = "277e04fad21e3af05a55cc414757b09a704f2a92";
+    version = "2f71549c519d8c047b3e3fd3c42261a6981998bc";
     src = fetchgit {
       url = "https://codeberg.org/andyg/leap.nvim";
-      rev = "277e04fad21e3af05a55cc414757b09a704f2a92";
+      rev = "2f71549c519d8c047b3e3fd3c42261a6981998bc";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [];
-      sha256 = "sha256-Yd64QLzeKWcfJEWkvr9944aKPkgNmlsN/OpARVFRBes=";
+      sha256 = "sha256-kkOMaKIknpimBn2h/OI6WBbaw0xgy1t8FY+MN6d1BXY=";
     };
     pretty-name = "leap.nvim";
-    date = "2026-09-27";
+    date = "2026-11-27";
   };
   plugin-lspkind-nvim = {
     pname = "plugin-lspkind-nvim";
@@ -256,29 +256,29 @@
   };
   plugin-mini-move = {
     pname = "plugin-mini-move";
-    version = "24d9bb2af6b6f747205fb5da0ec51a7d621077d7";
+    version = "640f7e3524e4d749d4dcaf1b462d974c3d38bd73";
     src = fetchFromGitHub {
       owner = "nvim-mini";
       repo = "mini.move";
-      rev = "24d9bb2af6b6f747205fb5da0ec51a7d621077d7";
+      rev = "640f7e3524e4d749d4dcaf1b462d974c3d38bd73";
       fetchSubmodules = false;
-      sha256 = "sha256-4+8wX5orE2Soj/lE/dxqimA1u5oB7OHbd/ne3gAx5ng=";
+      sha256 = "sha256-gGc/LUmecErivLd9SjYGtthDhuQGoLnNiX3WyUWSpB4=";
     };
     pretty-name = "mini.move";
-    date = "2026-11-13";
+    date = "2026-11-20";
   };
   plugin-mini-surround = {
     pname = "plugin-mini-surround";
-    version = "c17f9e2b2d685376b8ae7bb2cd8bb51dc7cd6d98";
+    version = "77f376bdebb3440ad13bc40b48062b29bccb7577";
     src = fetchFromGitHub {
       owner = "nvim-mini";
       repo = "mini.surround";
-      rev = "c17f9e2b2d685376b8ae7bb2cd8bb51dc7cd6d98";
+      rev = "77f376bdebb3440ad13bc40b48062b29bccb7577";
       fetchSubmodules = false;
-      sha256 = "sha256-c1iwPyvg/tKrem5WLILCYlGmIF6dFesoZftakUl8/t4=";
+      sha256 = "sha256-sVIt4JJ1KtWo/390QRAMTQQk67IbL8Zegd6lR/P/yFU=";
     };
     pretty-name = "mini.surround";
-    date = "2026-11-13";
+    date = "2026-11-20";
   };
   plugin-neocord = {
     pname = "plugin-neocord";
@@ -347,29 +347,29 @@
   };
   plugin-nvim-lint = {
     pname = "plugin-nvim-lint";
-    version = "52107ce2076a27a285af781248e2c59bad817cd0";
+    version = "6bf29b9dbdad60b38b489b23309c22ba6d4c915a";
     src = fetchFromGitHub {
       owner = "mfussenegger";
       repo = "nvim-lint";
-      rev = "52107ce2076a27a285af781248e2c59bad817cd0";
+      rev = "6bf29b9dbdad60b38b489b23309c22ba6d4c915a";
       fetchSubmodules = false;
-      sha256 = "sha256-Q/UqA4DQ242FXcUYYAB7RWQ6RdUkDC57M97k3SWx2Gw=";
+      sha256 = "sha256-N8Db2DU0swrBdULCqTSrWX2mtiX8QFpzNwA5y28uh8Q=";
     };
     pretty-name = "nvim-lint";
-    date = "2026-10-29";
+    date = "2026-11-19";
   };
   plugin-nvim-lspconfig = {
     pname = "plugin-nvim-lspconfig";
-    version = "443d92c6bea761ab54cdde46fb197a2b4d614bdd";
+    version = "76f4cafc49677a34dc8ad8142b773d78ab4a041e";
     src = fetchFromGitHub {
       owner = "neovim";
       repo = "nvim-lspconfig";
-      rev = "443d92c6bea761ab54cdde46fb197a2b4d614bdd";
+      rev = "76f4cafc49677a34dc8ad8142b773d78ab4a041e";
       fetchSubmodules = false;
-      sha256 = "sha256-msQSsrB6PjgaO09q3iTSS7ydiUA/XRYuwi6gh3Vk74Q=";
+      sha256 = "sha256-LfBjsXCsgd76Ey6327+mfHMFch1Olmo1fCJN/YFoFys=";
     };
     pretty-name = "nvim-lspconfig";
-    date = "2026-11-10";
+    date = "2026-11-25";
   };
   plugin-nvim-treesitter-textobjects = {
     pname = "plugin-nvim-treesitter-textobjects";
@@ -477,16 +477,16 @@
   };
   plugin-render-markdown-nvim = {
     pname = "plugin-render-markdown-nvim";
-    version = "8801162e041e34c64d0d1397cd1f353a14b01950";
+    version = "a67f826164c38c836fc6060f32b275c4c43317a7";
     src = fetchFromGitHub {
       owner = "MeanderingProgrammer";
       repo = "render-markdown.nvim";
-      rev = "8801162e041e34c64d0d1397cd1f353a14b01950";
+      rev = "a67f826164c38c836fc6060f32b275c4c43317a7";
       fetchSubmodules = false;
-      sha256 = "sha256-kpA9eecmWt88+jZrb63t2dUuZRY3kxTRnqKfcl3JdXA=";
+      sha256 = "sha256-hOLbiYom9j3yVoSRPNWrfZ3rpa2vdJ3HxvFaV9Qw3Dc=";
     };
     pretty-name = "render-markdown.nvim";
-    date = "2026-11-12";
+    date = "2026-11-16";
   };
   plugin-scope-nvim = {
     pname = "plugin-scope-nvim";
