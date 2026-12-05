@@ -116,7 +116,7 @@
   },
   "plugin-conform-nvim": {
     "cargoLock": null,
-    "date": "2026-08-11",
+    "date": "2026-12-02",
     "extract": null,
     "name": "plugin-conform-nvim",
     "passthru": {
@@ -130,12 +130,12 @@
       "name": null,
       "owner": "stevearc",
       "repo": "conform.nvim",
-      "rev": "016802de402556da54c36bd7359b441266b01cdd",
-      "sha256": "sha256-7VkQLpkDak/O5tphT/EWX/rE9r0Dd2UCF5CFbl4rK+A=",
+      "rev": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
+      "sha256": "sha256-7Tqr/dUVjNHrQJmQMxil1orZqtpkI0bvvtgXZPVKTUU=",
       "sparseCheckout": [],
       "type": "github"
     },
-    "version": "016802de402556da54c36bd7359b441266b01cdd"
+    "version": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82"
   },
   "plugin-darkrose-nvim": {
     "cargoLock": null,
@@ -254,7 +254,7 @@
   },
   "plugin-gitsigns-nvim": {
     "cargoLock": null,
-    "date": "2026-11-25",
+    "date": "2026-12-04",
     "extract": null,
     "name": "plugin-gitsigns-nvim",
     "passthru": {
@@ -268,12 +268,12 @@
       "name": null,
       "owner": "lewis6991",
       "repo": "gitsigns.nvim",
-      "rev": "166c03131e6a3528f692dd89f37668d991f17baa",
-      "sha256": "sha256-tdGW+llx0ZpYWgf0wJANdT3qKeiCMWO03+REny67dKM=",
+      "rev": "3a807e2df9b8cf65997d49d41842d6229b484eed",
+      "sha256": "sha256-rhip0EIhNV4dsq24hEkEV7K45Qorcx6fGjtv1J3SnUg=",
       "sparseCheckout": [],
       "type": "github"
     },
-    "version": "166c03131e6a3528f692dd89f37668d991f17baa"
+    "version": "3a807e2df9b8cf65997d49d41842d6229b484eed"
   },
   "plugin-guess-indent-nvim": {
     "cargoLock": null,
@@ -300,7 +300,7 @@
   },
   "plugin-indent-blankline-nvim": {
     "cargoLock": null,
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "extract": null,
     "name": "plugin-indent-blankline-nvim",
     "passthru": {
@@ -314,12 +314,12 @@
       "name": null,
       "owner": "lukas-reineke",
       "repo": "indent-blankline.nvim",
-      "rev": "fbc6d88222b5f75613cb95a22e89aa2f4e318a81",
-      "sha256": "sha256-w5uOIzYA13Qb5WvfyKVYWOl8WKxY08wyIc+r37U3/cM=",
+      "rev": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
+      "sha256": "sha256-TPjuyilTIXxqp78flAOq4aVD+e4TUd8dTxvTOthLfUA=",
       "sparseCheckout": [],
       "type": "github"
     },
-    "version": "fbc6d88222b5f75613cb95a22e89aa2f4e318a81"
+    "version": "241f445e6b6e71880a5c535d450e36d9e85c9f61"
   },
   "plugin-lazy-nvim": {
     "cargoLock": null,
@@ -621,7 +621,7 @@
   },
   "plugin-nvim-lspconfig": {
     "cargoLock": null,
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "extract": null,
     "name": "plugin-nvim-lspconfig",
     "passthru": {
@@ -635,12 +635,12 @@
       "name": null,
       "owner": "neovim",
       "repo": "nvim-lspconfig",
-      "rev": "76f4cafc49677a34dc8ad8142b773d78ab4a041e",
-      "sha256": "sha256-LfBjsXCsgd76Ey6327+mfHMFch1Olmo1fCJN/YFoFys=",
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
+      "sha256": "sha256-kI1hlhaOBm4iLaEnjLZIFJjDydjIMV4wlFRAvYaHK6A=",
       "sparseCheckout": [],
       "type": "github"
     },
-    "version": "76f4cafc49677a34dc8ad8142b773d78ab4a041e"
+    "version": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731"
   },
   "plugin-nvim-treesitter-textobjects": {
     "cargoLock": null,
@@ -736,7 +736,7 @@
   },
   "plugin-nvim-web-devicons": {
     "cargoLock": null,
-    "date": "2026-11-06",
+    "date": "2026-12-04",
     "extract": null,
     "name": "plugin-nvim-web-devicons",
     "passthru": {
@@ -750,16 +750,16 @@
       "name": null,
       "owner": "nvim-tree",
       "repo": "nvim-web-devicons",
-      "rev": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
-      "sha256": "sha256-7tYeIZnT+ZkU/rIPIqkcMIn61tEqH4afCY+7EsnbzR4=",
+      "rev": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e",
+      "sha256": "sha256-Pc6jvaRPp5D3f9ZoY4u/O917wyShmzVsL+dyUmGGs9A=",
       "sparseCheckout": [],
       "type": "github"
     },
-    "version": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c"
+    "version": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e"
   },
   "plugin-oil-nvim": {
     "cargoLock": null,
-    "date": "2026-10-11",
+    "date": "2026-12-02",
     "extract": null,
     "name": "plugin-oil-nvim",
     "passthru": {
@@ -773,12 +773,12 @@
       "name": null,
       "owner": "stevearc",
       "repo": "oil.nvim",
-      "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
-      "sha256": "sha256-s9FqZ+hCbxBvKI7qn7mGUOFYRBOq1qInfbk4kupaZNQ=",
+      "rev": "b01b38ee78db96404c139f6c8f50a44be55fe66e",
+      "sha256": "sha256-iKjzaHRbSZ2bJPHqGjCtZ8K7xAAa/MNJAwTdjunm4Ck=",
       "sparseCheckout": [],
       "type": "github"
     },
-    "version": "d3733d933833a0e59b813ecec99341527adf0c28"
+    "version": "b01b38ee78db96404c139f6c8f50a44be55fe66e"
   },
   "plugin-plenary-nvim": {
     "cargoLock": null,
@@ -828,7 +828,7 @@
   },
   "plugin-render-markdown-nvim": {
     "cargoLock": null,
-    "date": "2026-11-16",
+    "date": "2026-12-01",
     "extract": null,
     "name": "plugin-render-markdown-nvim",
     "passthru": {
@@ -842,12 +842,12 @@
       "name": null,
       "owner": "MeanderingProgrammer",
       "repo": "render-markdown.nvim",
-      "rev": "a67f826164c38c836fc6060f32b275c4c43317a7",
-      "sha256": "sha256-hOLbiYom9j3yVoSRPNWrfZ3rpa2vdJ3HxvFaV9Qw3Dc=",
+      "rev": "d0eec75532054052517b493f70d9e804fb40a35c",
+      "sha256": "sha256-tOyQ6agLP2u2NU7/yA8YeoXtTo2m9HkFsBIYMnCfCtI=",
       "sparseCheckout": [],
       "type": "github"
     },
-    "version": "a67f826164c38c836fc6060f32b275c4c43317a7"
+    "version": "d0eec75532054052517b493f70d9e804fb40a35c"
   },
   "plugin-scope-nvim": {
     "cargoLock": null,
