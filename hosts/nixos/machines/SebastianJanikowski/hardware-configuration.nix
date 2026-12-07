@@ -13,7 +13,6 @@
     initrd = {
       luks.devices.root = {
         device = "/dev/disk/by-partlabel/NixOS";
-        preLVM = true;
         allowDiscards = true;
       };
       availableKernelModules = ["nvme" "xhci_pci" "thunderbolt" "i915"];
