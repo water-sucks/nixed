@@ -17,6 +17,12 @@ in
         }
       '';
 
+      dconf.settings = {
+        "org/GnuCash/dialogs/new-user" = {
+          first-startup = false;
+        };
+      };
+
       persistence = {
         directories = [
           ".config/gnucash"
