@@ -69,6 +69,8 @@ in {
       atuin-username = atuinSecretBlock "username";
       atuin-password = atuinSecretBlock "password";
       atuin-enc-key = atuinSecretBlock "encryption_key";
+
+      alphavantage-api-key = secretBlock ./secrets/cash.yml "alphavantage-api-key";
     };
   };
 
