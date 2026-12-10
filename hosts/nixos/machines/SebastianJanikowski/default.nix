@@ -29,6 +29,7 @@
     ../../profiles/sound.nix
     ../../profiles/bluetooth.nix
     ../../profiles/i18n.nix
+    ../../profiles/keyboard.nix
     ../../profiles/printers.nix
     ../../profiles/tailscale.nix
     ../../profiles/optnix.nix
