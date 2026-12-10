@@ -10,6 +10,11 @@
       gfxmodeEfi = "1920x1080";
     };
 
+    zfs = {
+      devNodes = "/dev/disk/by-uuid";
+      forceImportRoot = false;
+    };
+
     initrd = {
       luks.devices.root = {
         device = "/dev/disk/by-partlabel/NixOS";
