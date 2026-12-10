@@ -14,7 +14,7 @@ in {
     ./hardware-configuration.nix
   ];
 
-  time.timeZone = "America/Los_Angeles";
+  time.timeZone = "Asia/Kolkata";
 
   networking.hostId = "7effc63b";
 
