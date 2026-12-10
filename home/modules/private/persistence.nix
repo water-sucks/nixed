@@ -11,14 +11,14 @@ in {
   options.persistence = {
     directories = lib.mkOption {
       # This may need refactoring if custom options are desired.
-      type = with lib.types; listOf str;
+      type = with lib.types; listOf (either str attrs);
       default = [];
       description = "Directories to persist for this user";
     };
 
     files = lib.mkOption {
       # This may need refactoring if custom options are desired.
-      type = with lib.types; listOf str;
+      type = with lib.types; listOf (either str attrs);
       default = [];
       description = "Files to persist for this user";
     };

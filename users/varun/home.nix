@@ -76,14 +76,20 @@ in {
 
   openrgb.profile = lib.mkIf isLinux "darkrose";
 
-  persistence.directories = lib.mkIf isLinux [
-    ".nixed"
-    "Code"
-    "Documents"
-    "Downloads"
-    "Music"
-    "Pictures"
-    "Videos"
-    "VMs"
-  ];
+  persistence.directories = let
+    dir = d: {
+      directory = d;
+      hideMount = false;
+    };
+  in
+    lib.mkIf isLinux (map dir [
+      ".nixed"
+      "Code"
+      "Documents"
+      "Downloads"
+      "Music"
+      "Pictures"
+      "Videos"
+      "VMs"
+    ]);
 }
