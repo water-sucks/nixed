@@ -1,0 +1,116 @@
+@import "FoxOne/userChrome.css";
+
+:root {
+  /* Main colorscheme (darkrose) */
+  --uc-color-base: #000000;
+  --uc-color-surface: #4d5566;
+  --uc-color-accent: #9e4244;
+  --uc-color-text: #c9c1c9;
+  --uc-color-hover: #281c2b;
+  --uc-tab-hover-text: #8b2950;
+
+  /* Feature toggles */
+  --uc-hide-extension-icons: 0;
+  --uc-show-context-splitview: 0;
+  --uc-show-loading-progress: 1;
+  --uc-dynamic-bookmarks: 0;
+  --uc-dynamic-bookmarks-newtab: 0;
+  --uc-hide-window-buttons: 1;
+
+  /* Fuck rounded corners, all the
+   * homies hate rounded corners! */
+  --uc-border-radius: 0px;
+
+  /* URL bar/tab dimensions */
+  --uc-active-tab-width: 200px !important;
+  --uc-inactive-tab-width: 200px !important;
+  --uc-tab-min-width: 200px !important;
+  --uc-urlbar-min-width: min(43vw, 630px);
+  --uc-urlbar-max-width: min(43vw, 630px);
+  --tab-width: 200px;
+  --tab-divider-inset: 7px;
+  --tab-divider-width: 1px;
+
+  /* Tab dividers */
+  --uc-tab-divider-color: color-mix(
+    in srgb,
+    var(--uc-color-surface) 55%,
+    var(--uc-color-base)
+  );
+
+  /* Browser background for about:blank
+   * and other newtab-like features */
+  --tabpanel-background-color: var(--uc-color-base) !important;
+}
+
+/* Hide close buttons on horizontal
+ * tabs, since they're ugly */
+#tabbrowser-tabs:not([orient="vertical"]:not([expanded]))
+  .tabbrowser-tab:not([pinned])
+  .tab-close-button {
+  display: none !important;
+}
+
+/* Use fixed-width horizontal tabs */
+#tabbrowser-tabs[orient="horizontal"] .tabbrowser-tab[fadein]:not([pinned]) {
+  flex: 0 0 var(--tab-width) !important;
+  width: var(--tab-width) !important;
+  min-width: var(--tab-width) !important;
+  max-width: var(--tab-width) !important;
+}
+
+/* Divider styling/positioning */
+#tabbrowser-tabs[orient="horizontal"]
+  .tabbrowser-tab[fadein]:not([pinned])
+  > .tab-stack {
+  position: relative !important;
+}
+
+#tabbrowser-tabs[orient="horizontal"]
+  .tabbrowser-tab[fadein]:not([pinned])
+  > .tab-stack::before,
+#tabbrowser-tabs[orient="horizontal"]
+  .tabbrowser-tab[fadein]:not([pinned]):not(
+    :has(~ .tabbrowser-tab:not([pinned]))
+  )
+  > .tab-stack::after {
+  content: "";
+  position: absolute;
+  inset-block: var(--tab-divider-inset);
+  width: var(--tab-divider-width);
+  background: var(--uc-tab-divider-color);
+  pointer-events: none;
+}
+
+/* Explicit left divider */
+#tabbrowser-tabs[orient="horizontal"]
+  .tabbrowser-tab[fadein]:not([pinned])
+  > .tab-stack::before {
+  inset-inline-start: 0;
+}
+
+/* Explicit divider on the final unpinned tab */
+#tabbrowser-tabs[orient="horizontal"]
+  .tabbrowser-tab[fadein]:not([pinned]):not(
+    :has(~ .tabbrowser-tab:not([pinned]))
+  )
+  > .tab-stack::after {
+  inset-inline-end: 0;
+}
+
+/* Remove tab corner rounding, because how
+ * many fucking times do I really need to
+ * teach you this lesson, old man? I. HATE.
+ * ROUNDED. CORNERS!!! */
+#tabbrowser-tabs .tabbrowser-tab,
+#tabbrowser-tabs .tabbrowser-tab > .tab-stack,
+#tabbrowser-tabs .tabbrowser-tab .tab-background {
+  border-radius: 0 !important;
+}
+
+/* Disable horizontal tab animations, so that
+ * I am more incentivzed to use more windows
+ * and be more mindful of my tab usage/focus. */
+#tabbrowser-tabs[orient="horizontal"] .tabbrowser-tab {
+  transition: none !important;
+}

@@ -1,9 +1,9 @@
 {
-  "cascadefox-theme": {
+  "FoxOne-theme": {
     "cargoLock": null,
-    "date": "2026-05-23",
+    "date": "2026-12-09",
     "extract": null,
-    "name": "cascadefox-theme",
+    "name": "FoxOne-theme",
     "passthru": null,
     "pinned": false,
     "src": {
@@ -11,13 +11,13 @@
       "fetchSubmodules": false,
       "leaveDotGit": false,
       "name": null,
-      "owner": "cascadefox",
-      "repo": "cascade",
-      "rev": "52dd00e76348bab226701c6316a8b6581549d21b",
-      "sha256": "sha256-MW6E9OaTGlnbHMRl8svgIyqd7BzYOjvUYi92sdgxNCc=",
+      "owner": "Firnschnee",
+      "repo": "FoxOne",
+      "rev": "043310c72dc0ca1aa439ade5e7d82a9d34048cd7",
+      "sha256": "sha256-kthhwakiM4kC1BZ1duKLHiH6CRMAeRoVkMhB0vQZfkk=",
       "sparseCheckout": [],
       "type": "github"
     },
-    "version": "52dd00e76348bab226701c6316a8b6581549d21b"
+    "version": "043310c72dc0ca1aa439ade5e7d82a9d34048cd7"
   }
 }

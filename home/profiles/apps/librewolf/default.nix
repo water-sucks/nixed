@@ -9,19 +9,7 @@
 
   sources = pkgs.callPackage _sources/generated.nix {};
 
-  cascadefox = pkgs.stdenv.mkDerivation {
-    name = "cascadefox-theme-src";
-    inherit (sources.cascadefox-theme) src;
-
-    patches = [./darkrose.patch];
-    dontBuild = true;
-
-    installPhase = ''
-      mkdir $out
-
-      cp -r chrome $out
-    '';
-  };
+  themeDir = sources.FoxOne-theme.src;
 
   settings = {
     "browser.download.start_downloads_in_tmp_dir" = false;
@@ -47,6 +35,8 @@
     "network.ssl_tokens_cache_capacity" = 10240;
 
     "general.smoothScroll" = false;
+    "toolkit.scrollbox.smoothScroll" = false;
+    "ui.prefersReducedMotion" = true;
   };
 in
   lib.mkMerge [
@@ -68,31 +58,8 @@ in
             bitwarden
           ];
 
-          userChrome = ''
-            @import "cascadefox/userChrome.css";
-          '';
-
-          userContent = ''
-            @-moz-document url(about:newtab), url(about:privatebrowsing), url(about:blank) {
-              .click-target-container *,
-              .top-sites-list * {
-                color: #fff !important;
-                text-shadow: 2px 2px 2px #222 !important;
-              }
-
-              body::before {
-                content: "";
-                z-index: -1;
-                position: fixed;
-                top: 0;
-                left: 0;
-                background-color: #101010;
-                background-size: cover;
-                width: 100vw;
-                height: 100vh;
-              }
-            }
-          '';
+          userChrome = ./userChrome.css;
+          userContent = ./userContent.css;
         };
       };
 
@@ -103,8 +70,8 @@ in
           else "${config.programs.librewolf.configPath}/default";
       in {
         "cascadefox-chrome" = {
-          source = "${cascadefox}/chrome";
-          target = "${prefix}/chrome/cascadefox";
+          source = "${themeDir}";
+          target = "${prefix}/chrome/FoxOne";
         };
       };
     }

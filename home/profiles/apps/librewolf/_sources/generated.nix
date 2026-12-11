@@ -5,16 +5,16 @@
   fetchFromGitHub,
   dockerTools,
 }: {
-  cascadefox-theme = {
-    pname = "cascadefox-theme";
-    version = "52dd00e76348bab226701c6316a8b6581549d21b";
+  FoxOne-theme = {
+    pname = "FoxOne-theme";
+    version = "043310c72dc0ca1aa439ade5e7d82a9d34048cd7";
     src = fetchFromGitHub {
-      owner = "cascadefox";
-      repo = "cascade";
-      rev = "52dd00e76348bab226701c6316a8b6581549d21b";
+      owner = "Firnschnee";
+      repo = "FoxOne";
+      rev = "043310c72dc0ca1aa439ade5e7d82a9d34048cd7";
       fetchSubmodules = false;
-      sha256 = "sha256-MW6E9OaTGlnbHMRl8svgIyqd7BzYOjvUYi92sdgxNCc=";
+      sha256 = "sha256-kthhwakiM4kC1BZ1duKLHiH6CRMAeRoVkMhB0vQZfkk=";
     };
-    date = "2026-05-23";
+    date = "2026-12-09";
   };
 }

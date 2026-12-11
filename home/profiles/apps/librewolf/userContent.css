@@ -1,0 +1,37 @@
+@import "FoxOne/userContent.css";
+
+:root {
+  --uc-color-base: #000000;
+  --uc-color-surface: #4d5566;
+  --uc-color-accent: #9e4244;
+  --uc-color-text: #c9c1c9;
+  --uc-color-hover: #281c2b;
+  --uc-tab-hover-text: #8b2950;
+
+  --uc-border-radius: 0px;
+  --uc-blank-canvas: 1;
+}
+
+/* Browser background for blank pages
+ * so that new tabs can be beautiful
+ * and bare for everyone to see */
+@-moz-document url("about:newtab") {
+  body:not(.activity-stream) {
+    background-color: var(--uc-color-base) !important;
+  }
+}
+
+@-moz-document url("about:blank") {
+  :root:has(> body:empty) {
+    backdrop-filter: opacity(1);
+  }
+  @container style(--uc-blank-canvas: 1) {
+    body:empty::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      backdrop-filter: var(--uc-blank-filter);
+    }
+  }
+}
