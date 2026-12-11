@@ -85,16 +85,16 @@
   };
   plugin-darkrose-nvim = {
     pname = "plugin-darkrose-nvim";
-    version = "7d3ffd24460dafdcdbd50322442b8f4d1152c6f6";
+    version = "e80181041dcd4778b9c51910ed64cd65718cb1af";
     src = fetchFromGitHub {
       owner = "water-sucks";
       repo = "darkrose.nvim";
-      rev = "7d3ffd24460dafdcdbd50322442b8f4d1152c6f6";
+      rev = "e80181041dcd4778b9c51910ed64cd65718cb1af";
       fetchSubmodules = false;
-      sha256 = "sha256-7z+TfwN1fRh4MrmFaz5RGJSXy1G5TQo1NDJ5SiZ+uyc=";
+      sha256 = "sha256-ZnpHYPiwNMTr4Ulk7N2niv+8FIat3Sa6sJUgZB94N1Y=";
     };
     pretty-name = "darkrose.nvim";
-    date = "2025-10-07";
+    date = "2026-12-11";
   };
   plugin-dressing-nvim = {
     pname = "plugin-dressing-nvim";

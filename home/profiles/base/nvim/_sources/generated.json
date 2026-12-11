@@ -139,7 +139,7 @@
   },
   "plugin-darkrose-nvim": {
     "cargoLock": null,
-    "date": "2025-10-07",
+    "date": "2026-12-11",
     "extract": null,
     "name": "plugin-darkrose-nvim",
     "passthru": {
@@ -153,12 +153,12 @@
       "name": null,
       "owner": "water-sucks",
       "repo": "darkrose.nvim",
-      "rev": "7d3ffd24460dafdcdbd50322442b8f4d1152c6f6",
-      "sha256": "sha256-7z+TfwN1fRh4MrmFaz5RGJSXy1G5TQo1NDJ5SiZ+uyc=",
+      "rev": "e80181041dcd4778b9c51910ed64cd65718cb1af",
+      "sha256": "sha256-ZnpHYPiwNMTr4Ulk7N2niv+8FIat3Sa6sJUgZB94N1Y=",
       "sparseCheckout": [],
       "type": "github"
     },
-    "version": "7d3ffd24460dafdcdbd50322442b8f4d1152c6f6"
+    "version": "e80181041dcd4778b9c51910ed64cd65718cb1af"
   },
   "plugin-dressing-nvim": {
     "cargoLock": null,
