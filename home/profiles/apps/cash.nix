@@ -47,6 +47,10 @@ in
         "org/GnuCash/dialogs/new-user" = {
           first-startup = false;
         };
+
+        "org/gnucash/GnuCash/general/register" = {
+          use-gnucash-color-theme = false;
+        };
       };
 
       persistence = {
