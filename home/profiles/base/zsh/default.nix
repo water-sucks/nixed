@@ -14,7 +14,6 @@ in
         enable = true;
         enableCompletion = true;
         completionInit = ''
-          setopt extendedglob
           autoload -Uz compinit
           if [[ -n $HOME/.zcompdump(#qN.mh+24) ]]; then
             compinit;
