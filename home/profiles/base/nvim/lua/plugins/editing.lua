@@ -60,15 +60,8 @@ mini_move.setup({
 wk.add({
   {
     mode = { "n", "x", "o" },
-    { "<Leader>s", "<Plug>(leap)", desc = "Leap" },
-    { "<Leader>w", "<Plug>(leap-from-window)", desc = "Leap across windows" },
-  },
-})
-wk.add({
-  {
-    mode = { "x", "o" },
-    { "su", "<Plug>(leap-forward-till)", desc = "Leap forward until" },
-    { "sU", "<Plug>(leap-backward-till)", desc = "Leap backward until" },
+    { ",", "<Plug>(leap)", desc = "Leap", remap = true },
+    { "S", "<Plug>(leap-from-window)", desc = "Leap across windows", remap = true },
   },
 })
 
