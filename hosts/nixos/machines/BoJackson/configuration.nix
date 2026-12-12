@@ -112,6 +112,8 @@
     };
   };
 
+  services.authentik.enable = true;
+
   services.earlyoom.enable = true;
 
   system.stateVersion = "26.05";

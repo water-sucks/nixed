@@ -14,5 +14,6 @@ _: {
     ../../profiles/nixos-cli.nix
     ../../profiles/tailscale.nix
     ../../profiles/sanjay-soup.nix
+    ../../profiles/authentik.nix
   ];
 }
