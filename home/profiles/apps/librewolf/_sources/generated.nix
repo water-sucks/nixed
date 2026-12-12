@@ -7,14 +7,14 @@
 }: {
   FoxOne-theme = {
     pname = "FoxOne-theme";
-    version = "043310c72dc0ca1aa439ade5e7d82a9d34048cd7";
+    version = "c7144c5df4c4feffb0c085539901a385d1c82b85";
     src = fetchFromGitHub {
       owner = "Firnschnee";
       repo = "FoxOne";
-      rev = "043310c72dc0ca1aa439ade5e7d82a9d34048cd7";
+      rev = "c7144c5df4c4feffb0c085539901a385d1c82b85";
       fetchSubmodules = false;
-      sha256 = "sha256-kthhwakiM4kC1BZ1duKLHiH6CRMAeRoVkMhB0vQZfkk=";
+      sha256 = "sha256-aT3RjVLMHdgp+LOFrV1gxpAf1ONvv0IYGOtCJWUJGTg=";
     };
-    date = "2026-12-09";
+    date = "2026-12-11";
   };
 }

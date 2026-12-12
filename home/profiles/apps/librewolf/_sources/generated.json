@@ -1,7 +1,7 @@
 {
   "FoxOne-theme": {
     "cargoLock": null,
-    "date": "2026-12-09",
+    "date": "2026-12-11",
     "extract": null,
     "name": "FoxOne-theme",
     "passthru": null,
@@ -13,11 +13,11 @@
       "name": null,
       "owner": "Firnschnee",
       "repo": "FoxOne",
-      "rev": "043310c72dc0ca1aa439ade5e7d82a9d34048cd7",
-      "sha256": "sha256-kthhwakiM4kC1BZ1duKLHiH6CRMAeRoVkMhB0vQZfkk=",
+      "rev": "c7144c5df4c4feffb0c085539901a385d1c82b85",
+      "sha256": "sha256-aT3RjVLMHdgp+LOFrV1gxpAf1ONvv0IYGOtCJWUJGTg=",
       "sparseCheckout": [],
       "type": "github"
     },
-    "version": "043310c72dc0ca1aa439ade5e7d82a9d34048cd7"
+    "version": "c7144c5df4c4feffb0c085539901a385d1c82b85"
   }
 }
