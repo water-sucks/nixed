@@ -72,6 +72,7 @@ in {
       keep-derivations = true
       fallback = true
       warn-dirty = false
+      !include nix.local.conf
     '';
   };
 }
