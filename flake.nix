@@ -3,18 +3,25 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+
     nixpkgs-stable.url = "github:nixos/nixpkgs/release-26.11";
 
     flake-parts.url = "github:hercules-ci/flake-parts";
 
-    home.url = "github:nix-community/home-manager";
-    home.inputs.nixpkgs.follows = "nixpkgs";
+    home = {
+      url = "github:nix-community/home-manager";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
-    darwin.url = "github:nix-darwin/nix-darwin";
-    darwin.inputs.nixpkgs.follows = "nixpkgs";
+    darwin = {
+      url = "github:nix-darwin/nix-darwin";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
-    determinate.url = "github:DeterminateSystems/determinate";
-    determinate.inputs.nixpkgs.follows = "nixpkgs";
+    determinate = {
+      url = "github:DeterminateSystems/determinate";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     impermanence.url = "github:nix-community/impermanence";
 
@@ -24,20 +31,26 @@
 
     sops-nix.url = "github:Mic92/sops-nix";
 
-    nixago.url = "github:nix-community/nixago";
-    nixago.inputs.nixpkgs.follows = "nixpkgs";
+    nixago = {
+      url = "github:nix-community/nixago";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     firefox-addons = {
       url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    nix-ai-tools.url = "github:numtide/llm-agents.nix";
-    nix-ai-tools.inputs.nixpkgs.follows = "nixpkgs";
+    nix-ai-tools = {
+      url = "github:numtide/llm-agents.nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
-    sanjay-soup.url = "sourcehut:~watersucks/sanjay-soup";
-    sanjay-soup.inputs.nixpkgs.follows = "nixpkgs";
-    sanjay-soup.inputs.flake-parts.follows = "flake-parts";
+    sanjay-soup = {
+      url = "sourcehut:~watersucks/sanjay-soup";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.flake-parts.follows = "flake-parts";
+    };
   };
 
   outputs = {
