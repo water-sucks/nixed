@@ -6,7 +6,7 @@
 }: let
   sources = pkgs.callPackage _sources/generated.nix {};
 
-  inherit (pkgs.stdenv.hostPlatform) isLinux isDarwin;
+  inherit (pkgs.stdenv.hostPlatform) isLinux;
 in
   lib.mkMerge [
     {
@@ -57,14 +57,6 @@ in
         };
       };
     }
-    (lib.mkIf isDarwin {
-      programs.zsh.initContent = ''
-        export PATH="$PATH:$HOME/.flutter-sdk/bin" # For Flutter development on Macs
-      '';
-      home.sessionVariables = {
-        FLUTTER_SDK = "$HOME/.flutter-sdk";
-      };
-    })
     (lib.mkIf isLinux {
       programs.zsh.shellAliases = {
         open = "xdg-open";
