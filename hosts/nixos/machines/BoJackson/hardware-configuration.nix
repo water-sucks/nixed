@@ -90,6 +90,11 @@
     neededForBoot = true;
   };
 
+  fileSystems."/locker/db-snapshots" = {
+    device = "rpool/db-snapshots";
+    fsType = "zfs";
+  };
+
   swapDevices = [
     {device = "/dev/zvol/rpool/swap";}
   ];

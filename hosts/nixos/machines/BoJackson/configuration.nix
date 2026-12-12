@@ -61,6 +61,14 @@
         owner = "sanjay";
         group = "sanjay";
       };
+      authentik-key = {
+        sopsFile = ./secrets/authentik.yml;
+        owner = "authentik";
+        group = "authentik";
+        mode = "0400";
+        format = "yaml";
+        key = "secret_key";
+      };
     };
   };
 
@@ -112,7 +120,51 @@
     };
   };
 
-  services.authentik.enable = true;
+  services.authentik = {
+    enable = true;
+    settings = {
+      secret_key = "file://${config.sops.secrets.authentik-key.path}";
+    };
+  };
+
+  services.postgresqlBackup = {
+    enable = true;
+    location = "/locker/db-snapshots/postgres";
+    databases = ["authentik"];
+    compression = "none"; # let ZFS zstd handle compression
+    startAt = "*-*-* 03:15:00";
+  };
+
+  systemd.tmpfiles.rules = [
+    "d /locker/db-snapshots/postgres 0750 postgres postgres -"
+  ];
+
+  systemd.services.postgresqlBackup-authentik = {
+    requires = ["locker-db\\x2dsnapshots.mount"];
+    after = ["locker-db\\x2dsnapshots.mount"];
+  };
+
+  services.sanoid = {
+    enable = true;
+    interval = "*:0/15";
+
+    templates.db = {
+      hourly = 0;
+      daily = 14;
+      monthly = 3;
+      autosnap = true;
+      autoprune = true;
+    };
+
+    datasets = {
+      "rpool/db-snapshots" = {
+        useTemplate = ["db"];
+        recursive = true;
+      };
+    };
+  };
+
+  # TODO: configure syncoid
 
   services.earlyoom.enable = true;
 

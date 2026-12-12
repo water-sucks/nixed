@@ -74,7 +74,7 @@ in {
       description = "authentik IdP daemon";
       wantedBy = ["multiuser.target"];
       after = ["network-online.target" "postgresql.service"];
-      requires = ["postgresql.service"];
+      requires = ["network-online.target" "postgresql.service"];
       restartTriggers = [settingsFile];
 
       environment = {
@@ -148,6 +148,13 @@ in {
       authentication = lib.mkAfter ''
         local authentik authentik peer
       '';
+    };
+
+    environment.persistence."/persist" = {
+      directories = [
+        authentikRootDir
+        "/var/lib/postgres"
+      ];
     };
   };
 }
