@@ -15,11 +15,7 @@ in
         enableCompletion = true;
         completionInit = ''
           autoload -Uz compinit
-          if [[ -n $HOME/.zcompdump(#qN.mh+24) ]]; then
-            compinit;
-          else
-            compinit -C;
-          fi;
+          compinit -C;
         '';
         history = {
           path = "${config.xdg.dataHome}/zsh/zsh_history";
