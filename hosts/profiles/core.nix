@@ -13,20 +13,18 @@ in {
         bat
         bc
         binutils
+        bottom
         coreutils
         curl
         dnsutils
         dosfstools
-        dutree
         fd
         git
-        bottom
         jq
         lsd
         lsof
         moreutils
         ncdu
-        nix-index
         neovim
         nmap
         ripgrep
@@ -35,15 +33,14 @@ in {
         zoxide
       ]
       ++ (lib.optionals isLinux [
+        file
         gptfdisk
         iputils
-        file
+        man-pages
+        man-pages-posix
         procs
         usbutils
         util-linux
-
-        man-pages
-        man-pages-posix
       ]);
 
     variables = {
