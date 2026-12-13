@@ -90,6 +90,7 @@
       superhtml
       vscode-langservers-extracted
       terraform-ls
+      tofu-ls
       tinymist
       zls
 

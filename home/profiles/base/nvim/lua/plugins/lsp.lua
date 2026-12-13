@@ -151,12 +151,19 @@ local server_configs = {
   },
   superhtml = {},
   svelte = {},
-  terraformls = {},
   tinymist = { settings = { formatterMode = "typstyle", exportPdf = "onSave" } },
   ts_ls = { root_markers = { "package.json" }, single_file_support = false },
   vala_ls = {},
   zls = {},
 }
+
+if vim.env.USE_OPENTOFU == "1" then
+  vim.lsp.config["tofu_ls"] = { capabilities = blink.get_lsp_capabilities({}) }
+  vim.lsp.enable("tofu_ls")
+else
+  vim.lsp.config["terraformls"] = { capabilities = blink.get_lsp_capabilities({}) }
+  vim.lsp.enable("terraformls")
+end
 
 vim.g.zig_fmt_parse_errors = 0
 
