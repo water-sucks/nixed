@@ -78,6 +78,32 @@ vim.diagnostic.config({
   },
 })
 
+local function is_opentofu_project(bufnr)
+  local root = vim.fs.root(bufnr, { ".terraform.lock.hcl", ".git" })
+  if not root then
+    return false
+  end
+
+  if vim.env.USE_OPENTOFU then
+    return true
+  end
+
+  if #vim.fn.glob(root .. "/*.tofu", false, true) > 0 then
+    return true
+  end
+
+  local file = io.open(root .. "/.terraform.lock.hcl", "r")
+  if file then
+    local first_line = file:read("*l")
+    file:close()
+    if first_line and first_line:find("tofu init", 1, true) then
+      return true
+    end
+  end
+
+  return false
+end
+
 local server_configs = {
   astro = {},
   bashls = {},
@@ -151,12 +177,33 @@ local server_configs = {
   },
   superhtml = {},
   svelte = {},
-  terraformls = {},
+  terraformls = {
+    root_dir = function(bufnr, on_dir)
+      if not is_opentofu_project(bufnr) then
+        on_dir(vim.fs.root(bufnr, { ".terraform.lock.hcl", ".git" }))
+      end
+    end,
+  },
   tinymist = { settings = { formatterMode = "typstyle", exportPdf = "onSave" } },
+  tofu_ls = {
+    root_dir = function(bufnr, on_dir)
+      if is_opentofu_project(bufnr) then
+        on_dir(vim.fs.root(bufnr, { ".terraform.lock.hcl", ".git" }))
+      end
+    end,
+  },
   ts_ls = { root_markers = { "package.json" }, single_file_support = false },
   vala_ls = {},
   zls = {},
 }
+
+if vim.env.USE_OPENTOFU == "1" then
+  vim.lsp.config["tofu_ls"] = { capabilities = blink.get_lsp_capabilities({}) }
+  vim.lsp.enable("tofu_ls")
+else
+  vim.lsp.config["terraformls"] = { capabilities = blink.get_lsp_capabilities({}) }
+  vim.lsp.enable("terraformls")
+end
 
 vim.g.zig_fmt_parse_errors = 0
 
