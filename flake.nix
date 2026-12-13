@@ -25,6 +25,11 @@
 
     impermanence.url = "github:nix-community/impermanence";
 
+    disko = {
+      url = "github:nix-community/disko";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nixos-cli.url = "github:nix-community/nixos-cli";
 
     optnix.url = "sourcehut:~watersucks/optnix";

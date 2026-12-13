@@ -55,6 +55,16 @@ in {
           ./modules/zfs-impermanence.nix
         ];
       };
+
+      JohnMadden = mkNixOS "JohnMadden" ./machines/JohnMadden {
+        system = "x86_64-linux";
+        modules = with inputs; [
+          sops-nix.nixosModules.sops
+          impermanence.nixosModules.impermanence
+          nixos-cli.nixosModules.nixos-cli
+          disko.nixosModules.disko
+        ];
+      };
     };
   };
 }
