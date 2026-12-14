@@ -39,6 +39,7 @@
       terraform = pkgs.mkShellNoCC {
         name = "nixed-terraform-shell";
         packages = with pkgs; [
+          lefthook
           opentofu
           vultr-cli
         ];
