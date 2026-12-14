@@ -3,6 +3,8 @@
 result
 .direnv
 .pre-commit-config.yaml
+.env
+.terraform
 
 # nixago: ignore-linked-files
 /treefmt.toml

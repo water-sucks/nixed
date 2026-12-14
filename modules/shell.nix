@@ -35,6 +35,15 @@
           ${pkgs.lefthook}/bin/lefthook install
         '';
       };
+
+      terraform = pkgs.mkShellNoCC {
+        name = "nixed-terraform-shell";
+        packages = with pkgs; [
+          opentofu
+          vultr-cli
+        ];
+        USE_OPENTOFU = 1;
+      };
     };
   };
 }
