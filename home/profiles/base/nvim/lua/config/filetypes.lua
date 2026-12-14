@@ -7,6 +7,8 @@ vim.filetype.add({
     fsi = "fsharp",
     fsx = "fsharp",
     scd = "scdoc",
+    tf = "terraform",
+    tfvars = "terraform-vars",
   },
   filename = {},
 })
