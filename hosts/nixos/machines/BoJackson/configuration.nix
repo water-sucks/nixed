@@ -4,8 +4,8 @@
   ...
 }: {
   imports = [
+    ./modules
     ./hardware-configuration.nix
-    ./modules/nixed-auto-update.nix
   ];
 
   networking = {

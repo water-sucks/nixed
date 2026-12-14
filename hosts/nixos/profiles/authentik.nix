@@ -127,17 +127,6 @@ in {
 
     services.postgresql = {
       enable = true;
-      package = pkgs.postgresql_18;
-      settings = {
-        # By default, only allow connections on a Unix socket.
-        # When enabling single-instance Postgres on a server,
-        # it is usually more ergonomic to use peer authentication
-        # based on Unix permissions if accessing with a particular
-        # systemd service anyway; when other services use this kind
-        # of Postgres in their configs, they can be generalized.
-        listen_addresses = lib.mkForce "";
-        password_encryption = "scram-sha-256";
-      };
       ensureDatabases = ["authentik"];
       ensureUsers = [
         {
@@ -153,7 +142,6 @@ in {
     environment.persistence."/persist" = {
       directories = [
         authentikRootDir
-        "/var/lib/postgres"
       ];
     };
   };
