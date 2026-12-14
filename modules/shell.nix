@@ -42,6 +42,9 @@
           lefthook
           opentofu
           vultr-cli
+          (pkgs.writeShellScriptBin "terraform" ''
+            "${lib.getExe opentofu}" "$@"
+          '')
         ];
         USE_OPENTOFU = 1;
       };
