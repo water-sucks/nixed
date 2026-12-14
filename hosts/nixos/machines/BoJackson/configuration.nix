@@ -135,13 +135,26 @@
     startAt = "*-*-* 03:15:00";
   };
 
-  systemd.tmpfiles.rules = [
-    "d /locker/db-snapshots/postgres 0750 postgres postgres -"
-  ];
+  # Instead of relying on tmpfiles, which is subject to
+  # global mount ordering circular dependencies, this
+  # just creates the required directory explicitly before
+  # starting the service.
+  systemd.services.ensure-postgres-backup-directory = {
+    before = ["postgresqlBackup-authentik.service"];
+    requiredBy = ["postgresqlBackup-authentik.service"];
 
-  systemd.services.postgresqlBackup-authentik = {
-    requires = ["locker-db\\x2dsnapshots.mount"];
-    after = ["locker-db\\x2dsnapshots.mount"];
+    unitConfig = {
+      RequiresMountsFor = "/locker/db-snapshots";
+    };
+
+    serviceConfig = {
+      Type = "oneshot";
+    };
+
+    script = ''
+      install -d -o postgres -g postgres -m 0700 \
+        /locker/db-snapshots/postgres
+    '';
   };
 
   services.sanoid = {
