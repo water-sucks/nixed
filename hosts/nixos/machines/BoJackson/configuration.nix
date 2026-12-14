@@ -181,5 +181,14 @@
 
   services.earlyoom.enable = true;
 
+  documentation = {
+    enable = false;
+    nixos.enable = false;
+  };
+
+  programs.nixos-cli = {
+    option-cache.enable = false;
+  };
+
   system.stateVersion = "26.05";
 }

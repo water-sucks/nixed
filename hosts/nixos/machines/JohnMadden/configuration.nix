@@ -76,6 +76,10 @@
     nixos.enable = false;
   };
 
+  programs.nixos-cli = {
+    option-cache.enable = false;
+  };
+
   services.journald = {
     settings.Journal = {
       SystemMaxUse = "100M";
