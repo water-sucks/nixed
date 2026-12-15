@@ -13,7 +13,7 @@
   environment.persistence."/persist".enable = false;
 
   users.users.admin = {
-    description = "BoJackson admin";
+    description = "JohnMadden admin";
     shell = pkgs.bash;
     isNormalUser = true;
     extraGroups = ["wheel"];

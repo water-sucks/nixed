@@ -6,7 +6,10 @@
   boot = {
     loader = {
       efi.efiSysMountPoint = "/boot/efi";
-      systemd-boot.enable = true;
+      grub = {
+        enable = true;
+        device = "/dev/vda";
+      };
       timeout = 1;
     };
 
@@ -105,30 +108,24 @@
 
   disko.devices = {
     disk.main = {
-      device = "/dev/nvme0n1";
+      device = "/dev/vda";
       type = "disk";
       content = {
-        type = "gpt";
-        partitions = {
-          ESP = {
-            type = "EF00";
-            size = "512M";
-            content = {
-              type = "filesystem";
-              format = "vfat";
-              mountpoint = "/boot/efi";
-            };
-          };
-          NixOS = {
-            type = "8300";
-            size = "100%";
+        type = "table";
+        format = "msdos";
+        partitions = [
+          {
+            name = "NixOS";
+            start = "1M";
+            end = "100%";
+            bootable = true;
             content = {
               type = "filesystem";
               format = "ext4";
               mountpoint = "/";
             };
-          };
-        };
+          }
+        ];
       };
     };
   };

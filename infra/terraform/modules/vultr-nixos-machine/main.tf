@@ -4,7 +4,7 @@ resource "vultr_instance" "machine" {
 
   region = var.region
   plan   = var.plan
-  os_id  = var.os_id
+  iso_id = var.installer_iso_id
 
   vpc_ids = var.vpc_ids
 

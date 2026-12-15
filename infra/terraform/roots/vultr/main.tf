@@ -12,7 +12,7 @@ resource "vultr_vpc" "varuns_vultr_playground" {
   region      = var.region
 }
 
-module "JohnMadden" {
+module "john_madden" {
   source = "../../modules/vultr-nixos-machine"
 
   name   = "JohnMadden"
@@ -23,7 +23,7 @@ module "JohnMadden" {
 
   tags = ["pangolin"]
 
-  install_nixos = var.install_nixos
+  install_nixos = var.nixos_bootstrap != null
 
   vultr_ssh_key_ids = [vultr_ssh_key.varun_gpg.id]
 
@@ -37,9 +37,9 @@ module "JohnMadden" {
 
   authorized_keys = [local.varun_gpg_key_id]
 
-  extra_files = var.install_nixos ? {
+  extra_files = var.nixos_bootstrap != null ? {
     sops_encryption_key = {
-      src  = var.JohnMadden_sops_age_key_path
+      src  = var.nixos_bootstrap.john_madden_sops_age_key_path
       dest = "/var/secrets/sops-key"
       mode = "0400"
     }

@@ -75,6 +75,7 @@
         ./modules/ssh-keys.nix
         ./modules/options-doc.nix
         ./modules/srht.nix
+        ./modules/vultr-iso-image.nix
 
         ./hosts/nixos
         ./hosts/darwin

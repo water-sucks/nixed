@@ -13,13 +13,14 @@ variable "plan" {
   type        = string
 }
 
-variable "os_id" {
-  description = "Initial Vultr OS image ID"
-  type        = number
-  # TODO: should this directly boot to a NIX_INSTALLER instead? This is Ubuntu
-  # for now, but this can be considered later to avoid `kexec` on
-  # resource-constrained machines
-  default = 2760 # Ubuntu 26.04 LTS x64
+variable "installer_iso_id" {
+  description = "NixOS installer image ISO"
+  type        = string
+  # NOTE: This was built manually! Figure out a way
+  # to automate it later or make it required for
+  # ease of use, possibly with Cloudflare R2 or some
+  # other provider
+  default = "fd7bbbcc-f0d9-4232-b351-abb538db5512"
 }
 
 variable "vpc_ids" {
@@ -46,13 +47,15 @@ variable "vultr_ssh_key_ids" {
   default     = []
 }
 
-variable "nixos_anywhere_flake_ref" {
+variable "nixos_anywhere_ref" {
   description = "Git ref or tag to use for nixos-anywhere repository"
+  type        = string
   default     = "1.14.0"
 }
 
 variable "install_nixos" {
   description = "Actually invoke `nixos-anywhere` and start NixOS installations"
+  type        = bool
   default     = false
 }
 
@@ -68,6 +71,7 @@ variable "nixos_configuration" {
 
 variable "build_on_remote" {
   description = "Build the NixOS configuration on the instance during installation"
+  type        = bool
   default     = true
 }
 
@@ -95,23 +99,29 @@ variable "extra_files" {
 
     error_message = <<EOF
 Each extra_files entry must have a unique destination path.
-Combine source files before provisioning if they need to share a destination."
+Combine source files before provisioning if they need to
+share a destination."
 EOF
   }
 
   validation {
     condition = alltrue([
-      for file in values(var.extra_files) :
-      startswith(file.dest, "/") &&
-      !strcontains(file.dest, "/../") &&
-      !strcontains(file.dest, "/./") &&
-      !strendswith(file.dest, "/..") &&
-      !strendswith(file.dest, "/.")
+      for file in values(var.extra_files) : abspath(file.dest) == file.dest
     ])
 
     error_message = <<EOF
 Extra file destinations must be absolute, normalized paths without dot or
 parent-directory components."
 EOF
+  }
+
+  validation {
+    condition = alltrue([
+      for file in values(var.extra_files) : fileexists(file.src)
+    ])
+
+    error_message = "Missing extra_files source file(s): ${join(", ", [
+      for k, file in var.extra_files : "${k} (${file.src})" if !fileexists(file.src)
+    ])}."
   }
 }
