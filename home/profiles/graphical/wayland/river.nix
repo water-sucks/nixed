@@ -34,7 +34,7 @@
     ''
       exec ${pkgs.waylock}/bin/waylock \
         -init-color 0x${c.bg-bright} \
-        -input-color 0x${c.dark-pink} \
+        -input-color 0x${c.orange} \
         -fail-color 0x${c.dark-red} \
         "$@"
     '';
