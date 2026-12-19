@@ -18,7 +18,7 @@
     environmentFile = config.sops.secrets.newt-env.path;
     settings = {
       endpoint = "https://pangolin.snare.dev";
-      native = true;
+      # native = true;
     };
   };
 
@@ -37,18 +37,18 @@
       StateDirectory = "newt";
       StateDirectoryMode = "0700";
 
-      RuntimeDirectory = "wireguard";
-      RuntimeDirectoryMode = "0755";
+      # RuntimeDirectory = "wireguard";
+      # RuntimeDirectoryMode = "0755";
 
       Environment = [
         "HOME=/var/lib/newt"
       ];
 
-      NoNewPrivileges = true;
-      PrivateUsers = lib.mkForce false;
-      PrivateDevices = lib.mkForce false;
-      AmbientCapabilities = ["CAP_NET_ADMIN"];
-      CapabilityBoundingSet = ["CAP_NET_ADMIN"];
+      # NoNewPrivileges = true;
+      # PrivateUsers = lib.mkForce false;
+      # PrivateDevices = lib.mkForce false;
+      # AmbientCapabilities = ["CAP_NET_ADMIN"];
+      # CapabilityBoundingSet = ["CAP_NET_ADMIN"];
     };
   };
 }
