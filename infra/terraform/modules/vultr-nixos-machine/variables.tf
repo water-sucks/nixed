@@ -15,12 +15,8 @@ variable "plan" {
 
 variable "installer_iso_id" {
   description = "NixOS installer image ISO"
+  default     = null
   type        = string
-  # NOTE: This was built manually! Figure out a way
-  # to automate it later or make it required for
-  # ease of use, possibly with Cloudflare R2 or some
-  # other provider
-  default = "fd7bbbcc-f0d9-4232-b351-abb538db5512"
 }
 
 variable "vpc_ids" {

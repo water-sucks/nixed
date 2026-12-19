@@ -4,7 +4,7 @@ resource "vultr_instance" "machine" {
 
   region = var.region
   plan   = var.plan
-  iso_id = var.installer_iso_id
+  iso_id = coalesce(var.installer_iso_id, vultr_iso_private.nixos_installer.id)
 
   vpc_ids = var.vpc_ids
 
@@ -14,4 +14,8 @@ resource "vultr_instance" "machine" {
   activation_email = false
 
   tags = concat(["nixos", "opentofu"], var.tags)
+}
+
+resource "vultr_iso_private" "nixos_installer" {
+  url = "https://slop-assets.snare.dev/nixos-vultr-installer.iso"
 }
