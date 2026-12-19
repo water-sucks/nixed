@@ -59,29 +59,29 @@
   };
   plugin-bullets-nvim = {
     pname = "plugin-bullets-nvim";
-    version = "cc162bfd3b49982e6707958dee399df4cb6ba0d3";
+    version = "c6ff177726f085f41f6a30a22732e3f396aabebc";
     src = fetchFromGitHub {
       owner = "bullets-vim";
       repo = "bullets.nvim";
-      rev = "cc162bfd3b49982e6707958dee399df4cb6ba0d3";
+      rev = "c6ff177726f085f41f6a30a22732e3f396aabebc";
       fetchSubmodules = false;
-      sha256 = "sha256-1hHaxX6XsHGsdPmdkzN+bmTGNBkLqrmXbYCTcTKjE1U=";
+      sha256 = "sha256-CCchcsAMZhjFAthDy1tzmLl6xA7sRqZuYbZT4bvhhHk=";
     };
     pretty-name = "bullets.nvim";
-    date = "2026-06-22";
+    date = "2026-12-19";
   };
   plugin-conform-nvim = {
     pname = "plugin-conform-nvim";
-    version = "a4938f667f36de219b97becb363c6d2296150ef2";
+    version = "d016443b1275c990cb7b278777e1129ee403191f";
     src = fetchFromGitHub {
       owner = "stevearc";
       repo = "conform.nvim";
-      rev = "a4938f667f36de219b97becb363c6d2296150ef2";
+      rev = "d016443b1275c990cb7b278777e1129ee403191f";
       fetchSubmodules = false;
-      sha256 = "sha256-4DEh636DNtCnICt6j8OxUuvVFr+63lACRPm11zIfXn8=";
+      sha256 = "sha256-H+dMabvktcebpdmAZCqUfXZ5ZT8C3lEyCzFhEoLJXbw=";
     };
     pretty-name = "conform.nvim";
-    date = "2026-12-09";
+    date = "2026-12-13";
   };
   plugin-darkrose-nvim = {
     pname = "plugin-darkrose-nvim";
@@ -150,16 +150,16 @@
   };
   plugin-gitsigns-nvim = {
     pname = "plugin-gitsigns-nvim";
-    version = "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48";
+    version = "af9d944f1975414b5642cc189fb80af65f04d547";
     src = fetchFromGitHub {
       owner = "lewis6991";
       repo = "gitsigns.nvim";
-      rev = "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48";
+      rev = "af9d944f1975414b5642cc189fb80af65f04d547";
       fetchSubmodules = false;
-      sha256 = "sha256-nfGu+DgGyotDTHUXXyp9G4ksVaxE4kk55jcMe1J9E1k=";
+      sha256 = "sha256-Og9AryGxxU4qme6VAeNxO7HjqSeMLS0V6WF4UA8CrnI=";
     };
     pretty-name = "gitsigns.nvim";
-    date = "2026-12-10";
+    date = "2026-12-15";
   };
   plugin-guess-indent-nvim = {
     pname = "plugin-guess-indent-nvim";
@@ -215,18 +215,18 @@
   };
   plugin-leap-nvim = {
     pname = "plugin-leap-nvim";
-    version = "2f71549c519d8c047b3e3fd3c42261a6981998bc";
+    version = "dbf9da73d1c70716a674fe3aafd1afa51a11bd23";
     src = fetchgit {
       url = "https://codeberg.org/andyg/leap.nvim";
-      rev = "2f71549c519d8c047b3e3fd3c42261a6981998bc";
+      rev = "dbf9da73d1c70716a674fe3aafd1afa51a11bd23";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [];
-      sha256 = "sha256-kkOMaKIknpimBn2h/OI6WBbaw0xgy1t8FY+MN6d1BXY=";
+      sha256 = "sha256-wH/3ocpwX600TZHwXcjKirKgR0cxhhGSl0159rpSdb0=";
     };
     pretty-name = "leap.nvim";
-    date = "2026-11-27";
+    date = "2026-12-17";
   };
   plugin-lspkind-nvim = {
     pname = "plugin-lspkind-nvim";
@@ -308,16 +308,16 @@
   };
   plugin-nvim-autopairs = {
     pname = "plugin-nvim-autopairs";
-    version = "3172f40c16563db871a58f20d205c710ad782311";
+    version = "f44225babc62e66ab77e4a9ab3af5223cbe518e4";
     src = fetchFromGitHub {
       owner = "windwp";
       repo = "nvim-autopairs";
-      rev = "3172f40c16563db871a58f20d205c710ad782311";
+      rev = "f44225babc62e66ab77e4a9ab3af5223cbe518e4";
       fetchSubmodules = false;
-      sha256 = "sha256-IcVPwyy5rEyuTydWicXVMdhDPyX5dNohN767dmPOzug=";
+      sha256 = "sha256-fkBtMLOFSq2QXkuuc7hj6MV5U2uuJndslHxmhgCHhrI=";
     };
     pretty-name = "nvim-autopairs";
-    date = "2026-10-10";
+    date = "2026-12-18";
   };
   plugin-nvim-colorizer-lua = {
     pname = "plugin-nvim-colorizer-lua";
@@ -347,29 +347,29 @@
   };
   plugin-nvim-lint = {
     pname = "plugin-nvim-lint";
-    version = "6bf29b9dbdad60b38b489b23309c22ba6d4c915a";
+    version = "232133d6aac0863e839abd81260c37da4c03f051";
     src = fetchFromGitHub {
       owner = "mfussenegger";
       repo = "nvim-lint";
-      rev = "6bf29b9dbdad60b38b489b23309c22ba6d4c915a";
+      rev = "232133d6aac0863e839abd81260c37da4c03f051";
       fetchSubmodules = false;
-      sha256 = "sha256-N8Db2DU0swrBdULCqTSrWX2mtiX8QFpzNwA5y28uh8Q=";
+      sha256 = "sha256-wDdDK+a8Rw1MhWL066jmnuDvHoUXGtdSq61ngpZ4soU=";
     };
     pretty-name = "nvim-lint";
-    date = "2026-11-19";
+    date = "2026-12-13";
   };
   plugin-nvim-lspconfig = {
     pname = "plugin-nvim-lspconfig";
-    version = "679e0746bcc04d523235fe5c3af5a11bd5edf75d";
+    version = "6658acf2ccc5234cc779207df69e0c82abb6b5f4";
     src = fetchFromGitHub {
       owner = "neovim";
       repo = "nvim-lspconfig";
-      rev = "679e0746bcc04d523235fe5c3af5a11bd5edf75d";
+      rev = "6658acf2ccc5234cc779207df69e0c82abb6b5f4";
       fetchSubmodules = false;
-      sha256 = "sha256-StKOCnVWl3HBsiMtV/hbOJ8GONtBz0dZT7ueoyBGZzI=";
+      sha256 = "sha256-7IMGECXlBc6icomhfLHE7F5yf/faQCVDVwqWwcHxWQI=";
     };
     pretty-name = "nvim-lspconfig";
-    date = "2026-12-11";
+    date = "2026-12-17";
   };
   plugin-nvim-treesitter-textobjects = {
     pname = "plugin-nvim-treesitter-textobjects";
@@ -386,16 +386,16 @@
   };
   plugin-nvim-ts-autotag = {
     pname = "plugin-nvim-ts-autotag";
-    version = "d7220b55e16ed3c04e88086256def5d282429493";
+    version = "dbecc3dacf47cfb6a68c444fc2243034986a61ee";
     src = fetchFromGitHub {
       owner = "windwp";
       repo = "nvim-ts-autotag";
-      rev = "d7220b55e16ed3c04e88086256def5d282429493";
+      rev = "dbecc3dacf47cfb6a68c444fc2243034986a61ee";
       fetchSubmodules = false;
-      sha256 = "sha256-L0A0at16v8SrylDAaRzUyU/H2vgd7zrT2WP+Ofgiv7s=";
+      sha256 = "sha256-3u0NXsegCDprjSXQa8TKe68IEZ199prz6BMVp959rGY=";
     };
     pretty-name = "nvim-ts-autotag";
-    date = "2026-10-03";
+    date = "2026-12-13";
   };
   plugin-nvim-ts-context-commentstring = {
     pname = "plugin-nvim-ts-context-commentstring";
@@ -425,29 +425,29 @@
   };
   plugin-nvim-web-devicons = {
     pname = "plugin-nvim-web-devicons";
-    version = "ff24e6b2dca4468aceb55418aa6938273dadb8eb";
+    version = "a4ae0b8c865d28e45eb364168ec0548cc54ab82b";
     src = fetchFromGitHub {
       owner = "nvim-tree";
       repo = "nvim-web-devicons";
-      rev = "ff24e6b2dca4468aceb55418aa6938273dadb8eb";
+      rev = "a4ae0b8c865d28e45eb364168ec0548cc54ab82b";
       fetchSubmodules = false;
-      sha256 = "sha256-CqxISTy1gsc90HgHpPxqBJBCwPTNnDjd6B9OZ9p2JLk=";
+      sha256 = "sha256-bitxLyxFFiofhoe5RBvoXilGjI1vIZrP7UhEtSny1HY=";
     };
     pretty-name = "nvim-web-devicons";
-    date = "2026-12-08";
+    date = "2026-12-16";
   };
   plugin-oil-nvim = {
     pname = "plugin-oil-nvim";
-    version = "a4f13bead0adbae0744ed8b9920144c9852e8a0f";
+    version = "4111fbea7a68b1f64527f3e531f78be895b286ee";
     src = fetchFromGitHub {
       owner = "stevearc";
       repo = "oil.nvim";
-      rev = "a4f13bead0adbae0744ed8b9920144c9852e8a0f";
+      rev = "4111fbea7a68b1f64527f3e531f78be895b286ee";
       fetchSubmodules = false;
-      sha256 = "sha256-n79GT75jLLSuobucmVujJoRGbmU4VDtIkafZdnYIPAw=";
+      sha256 = "sha256-gMpaCIHSw2XdoQCotsq7i4U0U6yad+rEQdy5EzDx0Jo=";
     };
     pretty-name = "oil.nvim";
-    date = "2026-12-09";
+    date = "2026-12-13";
   };
   plugin-plenary-nvim = {
     pname = "plugin-plenary-nvim";
@@ -503,16 +503,16 @@
   };
   plugin-sort-nvim = {
     pname = "plugin-sort-nvim";
-    version = "fa6318fc6676294bff0fd56ae8e8f9552be1ac7e";
+    version = "125346462ee0e54a252f0e65e865f929a92cc4e9";
     src = fetchFromGitHub {
       owner = "sQVe";
       repo = "sort.nvim";
-      rev = "fa6318fc6676294bff0fd56ae8e8f9552be1ac7e";
+      rev = "125346462ee0e54a252f0e65e865f929a92cc4e9";
       fetchSubmodules = false;
-      sha256 = "sha256-ZCMevcK3lqz8pXsozd4p0bbv1DpASBOtQD0ikDTRZtc=";
+      sha256 = "sha256-fVr5/itOXe6uXz4RponM9fB5g/0zM1ubWRcu59bIfPo=";
     };
     pretty-name = "sort.nvim";
-    date = "2026-04-17";
+    date = "2026-12-17";
   };
   plugin-telescope-nvim = {
     pname = "plugin-telescope-nvim";

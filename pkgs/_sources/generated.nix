@@ -30,10 +30,10 @@
   };
   nsmb-mvl = {
     pname = "nsmb-mvl";
-    version = "v2.2.0.1";
+    version = "v2.2.1.0";
     src = fetchurl {
-      url = "https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/releases/download/v2.2.0.1/MarioVsLuigi-Linux-v2.2.0.1.zip";
-      sha256 = "sha256-Cq79hebb0HEQazHi8/B3y8iccFMONk7HhdUOuzHMS6M=";
+      url = "https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/releases/download/v2.2.1.0/MarioVsLuigi-Linux-v2.2.1.0.zip";
+      sha256 = "sha256-dPQ3g7l+36z/94MzlOzeEXSdmpEMUUF1TO2PoxT9n1g=";
     };
   };
 }
