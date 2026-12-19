@@ -112,8 +112,14 @@
       type = "disk";
       content = {
         type = "table";
-        format = "msdos";
+        format = "gpt";
         partitions = [
+          # BIOS boot partition
+          {
+            size = "1M";
+            type = "EF02";
+            attributes = [0];
+          }
           {
             name = "NixOS";
             start = "1M";
