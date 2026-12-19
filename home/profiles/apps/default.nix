@@ -18,6 +18,7 @@
     ./mpv.nix
     ./nemo.nix
     ./obs.nix
+    ./pangolin.nix
     ./sioyek.nix
     ./syncthing.nix
     ./tidal.nix
