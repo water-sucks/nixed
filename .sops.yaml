@@ -21,7 +21,7 @@ creation_rules:
   - path_regex: hosts/nixos/machines/BoJackson/secrets/.*
     key_groups:
       - pgp:
-          -      *varun
+          - *varun
         age:
           - *BoJackson
   - path_regex: hosts/nixos/machines/JohnMadden/secrets/.*

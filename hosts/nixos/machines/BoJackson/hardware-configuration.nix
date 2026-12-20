@@ -95,6 +95,11 @@
     fsType = "zfs";
   };
 
+  fileSystems."/var/lib/openbao" = {
+    device = "rpool/openbao";
+    fsType = "zfs";
+  };
+
   swapDevices = [
     {device = "/dev/zvol/rpool/swap";}
   ];
