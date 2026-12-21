@@ -29,6 +29,7 @@
           nvfetcher
           git-crypt
           prettier
+          openbao
         ];
         shellHook = ''
           ${(nixago.lib.${system}.makeAll nixagoConfigs).shellHook}
@@ -45,6 +46,7 @@
           (pkgs.writeShellScriptBin "terraform" ''
             "${lib.getExe opentofu}" "$@"
           '')
+          openbao
         ];
         USE_OPENTOFU = 1;
       };
