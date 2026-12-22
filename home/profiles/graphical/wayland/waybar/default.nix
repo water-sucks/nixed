@@ -173,6 +173,7 @@ in {
         "custom/explorer" = {
           format = "λ";
           on-click = "${rofi} -show combi -combi-modi 'drun,window,run,ssh' -modi combi";
+          align = 0.5;
         };
         "river/tags" = {
           "num-tags" = 9;
@@ -193,6 +194,7 @@ in {
         "custom/powermenu" = {
           format = "󰐥";
           on-click = "rofi-power-menu";
+          align = 0.5;
         };
       };
     };

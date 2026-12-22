@@ -82,8 +82,9 @@ window#waybar {
 #tray,
 #custom-explorer,
 #custom-powermenu {
-  margin: 5px;
-  padding: 3px;
+  padding: 2px;
+  margin: 4px;
+  min-width: 24px;
 }
 
 #backlight,
