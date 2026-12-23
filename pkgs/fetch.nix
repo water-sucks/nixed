@@ -13,4 +13,9 @@
     "src.github" = "microsoft/java-debug";
     "fetch.github" = "microsoft/java-debug";
   };
+
+  authentik = {
+    "src.manual" = "goauthentik/authentik";
+    "fetch.github" = "goauthentik/authentik";
+  };
 }

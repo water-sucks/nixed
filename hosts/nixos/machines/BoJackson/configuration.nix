@@ -61,14 +61,6 @@
         owner = "sanjay";
         group = "sanjay";
       };
-      authentik-key = {
-        sopsFile = ./secrets/authentik.yml;
-        owner = "authentik";
-        group = "authentik";
-        mode = "0400";
-        format = "yaml";
-        key = "secret_key";
-      };
     };
   };
 
@@ -117,63 +109,6 @@
   systemd.services.sanjaysoup = {
     serviceConfig = {
       EnvironmentFile = config.sops.secrets.sanjay-soup-env.path;
-    };
-  };
-
-  services.authentik = {
-    enable = true;
-    settings = {
-      secret_key = "file://${config.sops.secrets.authentik-key.path}";
-    };
-  };
-
-  services.postgresqlBackup = {
-    enable = true;
-    location = "/locker/db-snapshots/postgres";
-    databases = ["authentik"];
-    compression = "none"; # let ZFS zstd handle compression
-    startAt = "*-*-* 03:15:00";
-  };
-
-  # Instead of relying on tmpfiles, which is subject to
-  # global mount ordering circular dependencies, this
-  # just creates the required directory explicitly before
-  # starting the service.
-  systemd.services.ensure-postgres-backup-directory = {
-    before = ["postgresqlBackup-authentik.service"];
-    requiredBy = ["postgresqlBackup-authentik.service"];
-
-    unitConfig = {
-      RequiresMountsFor = "/locker/db-snapshots";
-    };
-
-    serviceConfig = {
-      Type = "oneshot";
-    };
-
-    script = ''
-      install -d -o postgres -g postgres -m 0700 \
-        /locker/db-snapshots/postgres
-    '';
-  };
-
-  services.sanoid = {
-    enable = true;
-    interval = "*:0/15";
-
-    templates.db = {
-      hourly = 0;
-      daily = 14;
-      monthly = 3;
-      autosnap = true;
-      autoprune = true;
-    };
-
-    datasets = {
-      "rpool/db-snapshots" = {
-        useTemplate = ["db"];
-        recursive = true;
-      };
     };
   };
 

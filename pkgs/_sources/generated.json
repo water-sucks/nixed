@@ -1,4 +1,25 @@
 {
+  "authentik": {
+    "cargoLock": null,
+    "date": null,
+    "extract": null,
+    "name": "authentik",
+    "passthru": null,
+    "pinned": false,
+    "src": {
+      "deepClone": false,
+      "fetchSubmodules": false,
+      "leaveDotGit": false,
+      "name": null,
+      "owner": "goauthentik",
+      "repo": "authentik",
+      "rev": "version/2026.11.1",
+      "sha256": "sha256-RJppOAtkdsJ6muw2/Hdg9siwAUcSHoJxPR4HxkQf3dg=",
+      "sparseCheckout": [],
+      "type": "github"
+    },
+    "version": "version/2026.11.1"
+  },
   "get-appname": {
     "cargoLock": null,
     "date": "2025-01-10",

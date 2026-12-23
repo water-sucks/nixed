@@ -17,9 +17,36 @@
     berkeley-mono = ./fonts/berkeley-mono;
   };
 in {
-  perSystem = {pkgs, ...}: {
+  perSystem = {
+    pkgs,
+    system,
+    ...
+  }: let
+    rustPlatform_1_100 = let
+      toolchain =
+        (inputs.fenix.packages.${system}.toolchainOf {
+          channel = "1.100.0";
+          sha256 = "sha256-MFHoWVcPZKjFrLnQnodCXbUsfZcofGfo9tV9fTTvklg=";
+        }).minimalToolchain;
+    in
+      pkgs.makeRustPlatform {
+        cargo = toolchain;
+        rustc = toolchain;
+      };
+  in {
     packages =
-      lib.mapAttrs (_: v: callPackage pkgs v {}) packages';
+      (lib.mapAttrs (_: v: callPackage pkgs v {}) packages')
+      // {
+        authentik = pkgs.callPackage ./services/authentik {
+          rustPlatform = rustPlatform_1_100;
+          inherit
+            (inputs)
+            pyproject-nix
+            uv2nix
+            pyproject-build-systems
+            ;
+        };
+      };
   };
 
   flake.overlays = {

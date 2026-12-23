@@ -5,6 +5,17 @@
   fetchFromGitHub,
   dockerTools,
 }: {
+  authentik = {
+    pname = "authentik";
+    version = "version/2026.11.1";
+    src = fetchFromGitHub {
+      owner = "goauthentik";
+      repo = "authentik";
+      rev = "version/2026.11.1";
+      fetchSubmodules = false;
+      sha256 = "sha256-RJppOAtkdsJ6muw2/Hdg9siwAUcSHoJxPR4HxkQf3dg=";
+    };
+  };
   get-appname = {
     pname = "get-appname";
     version = "c22fd3a9181279d4742578b8d0e279cded82b3f2";
