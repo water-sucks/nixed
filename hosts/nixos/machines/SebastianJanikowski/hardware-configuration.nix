@@ -87,7 +87,7 @@
     settings = {
       Login = {
         HandlePowerKey = "suspend";
-        LidSwitch = "suspend";
+        HandleLidSwitch = "suspend";
       };
     };
   };
