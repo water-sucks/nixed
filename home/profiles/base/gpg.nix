@@ -20,6 +20,8 @@ in
         settings = {
           trust-model = "tofu+pgp";
         };
+        mutableKeys = false;
+        mutableTrust = false;
       };
 
       services.gpg-agent = {
