@@ -27,6 +27,8 @@ in
         pinentry.package = pinentryPackage;
         defaultCacheTtl = 60 * 30;
         enableSshSupport = true;
+        mutableKeys = false;
+        mutableTrust = false;
 
         # HM's shell hooks run bare `gpg-connect-agent updatestartuptty` with no
         # timeout; a wedged agent hangs every new interactive shell.
