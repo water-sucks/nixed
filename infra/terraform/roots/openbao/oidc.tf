@@ -4,6 +4,8 @@ resource "vault_jwt_auth_backend" "oidc" {
 
   description = "Authentik OIDC authentication"
 
+  default_role = "user"
+
   oidc_discovery_url = "https://auth.snare.dev/application/o/openbao/"
   oidc_client_id     = data.terraform_remote_state.authentik.outputs.openbao_client_id
   oidc_client_secret = data.terraform_remote_state.authentik.outputs.openbao_client_secret
@@ -15,7 +17,7 @@ resource "vault_jwt_auth_backend_role" "users" {
   role_name = "user"
   role_type = "oidc"
 
-  user_claim   = "sub"
+  user_claim   = "email"
   groups_claim = "groups"
 
   oidc_scopes = [
