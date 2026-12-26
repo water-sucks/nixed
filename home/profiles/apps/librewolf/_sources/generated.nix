@@ -4,17 +4,18 @@
   fetchurl,
   fetchFromGitHub,
   dockerTools,
-}: {
+}:
+{
   FoxOne-theme = {
     pname = "FoxOne-theme";
-    version = "67a520dabca431e2d6278a93e212175e3c8004c9";
+    version = "7eb30c7c3dee6d966e7a024f681c3cc9c66410d4";
     src = fetchFromGitHub {
       owner = "Firnschnee";
       repo = "FoxOne";
-      rev = "67a520dabca431e2d6278a93e212175e3c8004c9";
+      rev = "7eb30c7c3dee6d966e7a024f681c3cc9c66410d4";
       fetchSubmodules = false;
-      sha256 = "sha256-C6BUxfTQl+v0pStZRabxCI7VUVVk9qd2hY2Bn6gv4uU=";
+      sha256 = "sha256-5PBQeMmNngiVvsazTE3Hm9oyAy8ZWI0Iv7uhzRAGEN8=";
     };
-    date = "2026-12-16";
+    date = "2026-12-23";
   };
 }

@@ -1,23 +1,23 @@
 {
-  "git-aliases": {
-    "cargoLock": null,
-    "date": "2026-08-06",
-    "extract": null,
-    "name": "git-aliases",
-    "passthru": null,
-    "pinned": false,
-    "src": {
-      "deepClone": false,
-      "fetchSubmodules": false,
-      "leaveDotGit": false,
-      "name": null,
-      "owner": "GitAlias",
-      "repo": "gitalias",
-      "rev": "7653169af41a9fa93d6f5c5e2aedb4c7ce801840",
-      "sha256": "sha256-nLXqRA6iB2ng/ESeu4dmccTNMg4wYPvBYJ2MlY1ci/A=",
-      "sparseCheckout": [],
-      "type": "github"
-    },
-    "version": "7653169af41a9fa93d6f5c5e2aedb4c7ce801840"
-  }
+    "git-aliases": {
+        "cargoLock": null,
+        "date": "2026-08-06",
+        "extract": null,
+        "name": "git-aliases",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "GitAlias",
+            "repo": "gitalias",
+            "rev": "7653169af41a9fa93d6f5c5e2aedb4c7ce801840",
+            "sha256": "sha256-nLXqRA6iB2ng/ESeu4dmccTNMg4wYPvBYJ2MlY1ci/A=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "7653169af41a9fa93d6f5c5e2aedb4c7ce801840"
+    }
 }

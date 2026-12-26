@@ -1,44 +1,44 @@
 {
-  "fast-syntax-highlighting": {
-    "cargoLock": null,
-    "date": null,
-    "extract": null,
-    "name": "fast-syntax-highlighting",
-    "passthru": null,
-    "pinned": false,
-    "src": {
-      "deepClone": false,
-      "fetchSubmodules": false,
-      "leaveDotGit": false,
-      "name": null,
-      "owner": "zdharma-continuum",
-      "repo": "fast-syntax-highlighting",
-      "rev": "v1.56",
-      "sha256": "sha256-caVMOdDJbAwo8dvKNgwwidmxOVst/YDda7lNx2GvOjY=",
-      "sparseCheckout": [],
-      "type": "github"
+    "fast-syntax-highlighting": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "fast-syntax-highlighting",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "zdharma-continuum",
+            "repo": "fast-syntax-highlighting",
+            "rev": "v1.56",
+            "sha256": "sha256-caVMOdDJbAwo8dvKNgwwidmxOVst/YDda7lNx2GvOjY=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v1.56"
     },
-    "version": "v1.56"
-  },
-  "zsh-autosuggestions": {
-    "cargoLock": null,
-    "date": null,
-    "extract": null,
-    "name": "zsh-autosuggestions",
-    "passthru": null,
-    "pinned": false,
-    "src": {
-      "deepClone": false,
-      "fetchSubmodules": false,
-      "leaveDotGit": false,
-      "name": null,
-      "owner": "zsh-users",
-      "repo": "zsh-autosuggestions",
-      "rev": "v0.7.1",
-      "sha256": "sha256-vpTyYq9ZgfgdDsWzjxVAE7FZH4MALMNZIFyEOBLm5Qo=",
-      "sparseCheckout": [],
-      "type": "github"
-    },
-    "version": "v0.7.1"
-  }
+    "zsh-autosuggestions": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "zsh-autosuggestions",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "zsh-users",
+            "repo": "zsh-autosuggestions",
+            "rev": "v0.7.1",
+            "sha256": "sha256-vpTyYq9ZgfgdDsWzjxVAE7FZH4MALMNZIFyEOBLm5Qo=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v0.7.1"
+    }
 }

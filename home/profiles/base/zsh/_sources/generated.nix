@@ -4,7 +4,8 @@
   fetchurl,
   fetchFromGitHub,
   dockerTools,
-}: {
+}:
+{
   fast-syntax-highlighting = {
     pname = "fast-syntax-highlighting";
     version = "v1.56";

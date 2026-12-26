@@ -4,7 +4,8 @@
   fetchurl,
   fetchFromGitHub,
   dockerTools,
-}: {
+}:
+{
   git-aliases = {
     pname = "git-aliases";
     version = "7653169af41a9fa93d6f5c5e2aedb4c7ce801840";

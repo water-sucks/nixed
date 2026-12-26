@@ -1,23 +1,23 @@
 {
-  "FoxOne-theme": {
-    "cargoLock": null,
-    "date": "2026-12-16",
-    "extract": null,
-    "name": "FoxOne-theme",
-    "passthru": null,
-    "pinned": false,
-    "src": {
-      "deepClone": false,
-      "fetchSubmodules": false,
-      "leaveDotGit": false,
-      "name": null,
-      "owner": "Firnschnee",
-      "repo": "FoxOne",
-      "rev": "67a520dabca431e2d6278a93e212175e3c8004c9",
-      "sha256": "sha256-C6BUxfTQl+v0pStZRabxCI7VUVVk9qd2hY2Bn6gv4uU=",
-      "sparseCheckout": [],
-      "type": "github"
-    },
-    "version": "67a520dabca431e2d6278a93e212175e3c8004c9"
-  }
+    "FoxOne-theme": {
+        "cargoLock": null,
+        "date": "2026-12-23",
+        "extract": null,
+        "name": "FoxOne-theme",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "Firnschnee",
+            "repo": "FoxOne",
+            "rev": "7eb30c7c3dee6d966e7a024f681c3cc9c66410d4",
+            "sha256": "sha256-5PBQeMmNngiVvsazTE3Hm9oyAy8ZWI0Iv7uhzRAGEN8=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "7eb30c7c3dee6d966e7a024f681c3cc9c66410d4"
+    }
 }
