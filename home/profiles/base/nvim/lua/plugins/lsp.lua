@@ -305,7 +305,6 @@ lint.linters_by_ft = {
   c = { "cppcheck" },
   cpp = { "cppcheck" },
   elixir = { "credo" },
-  gitcommit = { "gitlint" },
   nix = { "statix" },
   python = { "mypy" },
   tex = { "chktex" },

@@ -101,7 +101,6 @@
       cppcheck
       deadnix
       editorconfig-checker
-      gitlint
       gofumpt
       nixfmt
       prettierDefaultConfig
