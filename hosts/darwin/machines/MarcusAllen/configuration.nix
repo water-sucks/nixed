@@ -27,7 +27,7 @@
     # Determinate's own Native Linux Builder is forced off by this module
     # (determinateNixd.builder.state = "disabled"); it needs a FlakeHub login.
     nixosVmBasedLinuxBuilder = {
-      enable = true;
+      enable = false;
       # Virtualization.framework instead of QEMU, with Rosetta for x86_64-linux.
       package = pkgs.darwin.linux-builder-vz;
       # Defaults to the guest's own system only; without x86_64-linux here,
