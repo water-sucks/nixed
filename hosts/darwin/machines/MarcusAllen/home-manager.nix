@@ -1,4 +1,11 @@
 let
+  gpgModule = {lib, ...}: {
+    programs.gpg = {
+      mutableKeys = lib.mkForce true;
+      mutableTrust = lib.mkForce true;
+    };
+  };
+
   kittyModule = {
     programs.kitty = {
       font.size = 13;
@@ -10,6 +17,7 @@ let
   };
 in {
   home-manager.sharedModules = [
+    gpgModule
     kittyModule
     wallpaperModule
   ];
