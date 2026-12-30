@@ -1,6 +1,7 @@
 {
   imports = [
     ./librewolf
+    ./pangolin
 
     ./aerc.nix
     ./asciinema.nix
@@ -18,7 +19,6 @@
     ./mpv.nix
     ./nemo.nix
     ./obs.nix
-    ./pangolin.nix
     ./sioyek.nix
     ./syncthing.nix
     ./tidal.nix

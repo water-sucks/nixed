@@ -1,0 +1,15 @@
+diff --git a/cmd/root.go b/cmd/root.go
+index dba9e8d..6c5a9ab 100644
+--- a/cmd/root.go
++++ b/cmd/root.go
+@@ -145,6 +145,10 @@ func commandNeedsCompanionReady(cmd *cobra.Command) bool {
+ }
+ 
+ func commandExemptFromCompanionReady(cmd *cobra.Command) bool {
++	if commandHasAncestor(cmd, "completion") {
++		return true
++	}
++
+ 	switch cmd.Name() {
+ 	case "version", "update", "login", "logout", "account", "org":
+ 		return true
