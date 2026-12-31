@@ -3,20 +3,15 @@
   lib,
   ...
 }: let
-  inherit (pkgs.stdenv.hostPlatform) isLinux isDarwin;
+  gnupg = pkgs.gnupg_25_experimental;
 
-  # GUI pinentry, though ugly, is required so SSH-via-gpg-agent
-  # is not tied to one pts. Linux is unchanged for now until I
-  # find a solution for this upstream.
-  pinentryPackage =
-    if isDarwin
-    then pkgs.pinentry_mac
-    else pkgs.pinentry-curses;
+  inherit (pkgs.stdenv.hostPlatform) isLinux;
 in
   lib.mkMerge [
     {
       programs.gpg = {
         enable = true;
+        package = gnupg;
         settings = {
           trust-model = "tofu+pgp";
         };
@@ -26,7 +21,7 @@ in
 
       services.gpg-agent = {
         enable = true;
-        pinentry.package = pinentryPackage;
+        pinentry.package = pkgs.pinentry-curses;
         defaultCacheTtl = 60 * 30;
         enableSshSupport = true;
 
@@ -43,12 +38,29 @@ in
       '';
     }
     (lib.mkIf isLinux {
-      persistence = {
-        directories = [".gnupg"];
+      systemd.user.services.gpg-agent = {
+        Unit = {
+          RefuseManualStart = lib.mkForce false;
+          Requires = lib.mkForce [];
+        };
+        Service = {
+          Type = lib.mkForce "forking";
+          ExecStart = lib.mkForce "${lib.getExe' gnupg "gpg-agent"} --verbose --daemon";
+          ExecStop = lib.mkForce "${lib.getExe' gnupg "gpgconf"} --kill gpg-agent";
+          Restart = "always";
+        };
+        Install = {
+          WantedBy = ["default.target"];
+        };
       };
 
-      systemd.user.services.gpg-agent = {
-        Unit.RefuseManualStart = lib.mkForce false;
+      systemd.user.sockets = {
+        gpg-agent.Install.WantedBy = lib.mkForce [];
+        gpg-agent-ssh.Install.WantedBy = lib.mkForce [];
+      };
+
+      persistence = {
+        directories = [".gnupg"];
       };
     })
   ]
